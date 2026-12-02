@@ -18,7 +18,7 @@ python3 validate-java-version.py <ruta-war|jar|dir> [versión-máxima]
 | Argumento | Obligatorio | Descripción |
 |---|---|---|
 | `ruta` | Sí | Un archivo `.war`, `.jar` o `.ear`, o un directorio (se recursa por el sistema de archivos) |
-| `versión-máxima` | No | Versión de Java objetivo. Default: `8` (también acepta `11`, `17`, etc.) |
+| `versión-máxima` | No | Versión de Java objetivo. Default: `8` (también acepta `11`, `17`, ..., `27`) |
 
 ### Ejemplos
 
